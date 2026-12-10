@@ -1,6 +1,6 @@
 # TeamProject-GroupAJLL
 
-### team : *
+### team :
 
 -loan
 
